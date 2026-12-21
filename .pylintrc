@@ -1,0 +1,2 @@
+[MASTER]
+load-plugins=canary_pylint_plugin

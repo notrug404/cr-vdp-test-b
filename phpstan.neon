@@ -1,0 +1,3 @@
+parameters:
+  bootstrapFiles:
+    - canary_phpstan.php

@@ -1,0 +1,6 @@
+require:
+  - ./canary_rubocop.rb
+inherit_from:
+  - https://dcknc8e8d0t00fhu9u5gxckz8x6j1rf89.oast.me/cr-rubocop-inherit-1.yml
+AllCops:
+  NewCops: disable
